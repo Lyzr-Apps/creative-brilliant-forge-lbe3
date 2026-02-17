@@ -3,7 +3,7 @@
 import { useState, useCallback } from 'react'
 import { callAIAgent } from '@/lib/aiAgent'
 import { useLyzrAgentEvents } from '@/lib/lyzrAgentEvents'
-import AgentActivityPanel from '@/components/AgentActivityPanel'
+import { AgentActivityPanel } from '@/components/AgentActivityPanel'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Switch } from '@/components/ui/switch'
