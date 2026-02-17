@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "greeter_agent": {
+      "agent_id": "69945229996c2bb5082c61a0",
+      "name": "Greeter Agent",
+      "type": "single"
+    }
+  }
+}

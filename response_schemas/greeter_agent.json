@@ -1,0 +1,17 @@
+{
+  "agent_name": "Greeter Agent",
+  "agent_id": "69945229996c2bb5082c61a0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "greeting": {
+        "type": "string",
+        "description": "The greeting message from the agent"
+      }
+    },
+    "required": ["greeting"]
+  }
+}

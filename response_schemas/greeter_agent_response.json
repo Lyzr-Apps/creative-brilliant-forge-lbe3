@@ -1,0 +1,14 @@
+{
+  "agent_name": "Greeter Agent",
+  "agent_id": "69945229996c2bb5082c61a0",
+  "description": "Responds with a simple 'hi' greeting every time it is triggered. Always returns the same greeting message.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "greeting": "string"
+  },
+  "example_response": {
+    "greeting": "The greeting message from the agent"
+  }
+}
